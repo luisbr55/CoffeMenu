@@ -1,0 +1,35 @@
+body {
+    font-family: Tahoma, Geneva, sans-serif;
+    background-color: #FFF6E5;
+    text-align: center;
+}
+h1 {
+    font-size: 36px;
+    text-decoration: underline;
+    color: #6E1501
+}
+.welcome {
+    text-align: center;
+    font-weight: 700;
+    color:#7A3A1D
+}
+h2 {
+    font-size: 24px;
+    color: #E0A028;
+}
+.dish-name {
+    color: #6B2E1A; 
+}
+footer{
+    color: #8B6F5A;
+    background-color: #FFF6E5;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.price{
+    color: #F2AA0F;
+}
